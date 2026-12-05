@@ -1,4 +1,4 @@
-# ovos-control-panel-media
+# <img src='icon.png' card_color='#558B2F' width='50' height='50' style='vertical-align:bottom'/> ovos-control-panel-media
 
 The Media page for
 [ovos-control-panel](https://github.com/OpenVoiceOS/ovos-control-panel): what
@@ -98,6 +98,14 @@ See the panel's
 [docs/pages.md](https://github.com/OpenVoiceOS/ovos-control-panel/blob/dev/docs/pages.md#panel-extensions)
 for how an extension is found.
 
+## Category
+
+**Music & Audio**
+
+## Tags
+
+#controlpanel #media #ocp #music #volume
+
 ## License
 
-Apache-2.0
+Apache-2.0. Maintained by Andreas Lorensen.
